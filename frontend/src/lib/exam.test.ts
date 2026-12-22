@@ -56,6 +56,8 @@ test("search ignores Turkish letters and case", () => {
     "ingılızce",
     "hlü",
     "hlu",
+    "hlü 0101",
+    "HLU 0101",
     "mesl ing",
     "mii",
   ]) {
