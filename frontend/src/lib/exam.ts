@@ -79,12 +79,13 @@ function foldForSearch(text: string): string {
 
 export function matchesCourse(course: Exam, query: string): boolean {
   const q = foldForSearch(query);
+  const codeQuery = q.replace(/\s+/g, "");
   const name = foldForSearch(course.name);
   const words = name.split(/\s+/);
 
   if (
-    foldForSearch(course.code).includes(q) ||
-    foldForSearch(course.search_code).includes(q) ||
+    foldForSearch(course.code).includes(codeQuery) ||
+    foldForSearch(course.search_code).includes(codeQuery) ||
     name.includes(q) ||
     words.map((w) => w[0] ?? "").join("") === q
   )
