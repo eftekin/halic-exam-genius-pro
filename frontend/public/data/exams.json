@@ -1,4 +1,4 @@
-{"updated_at": "2026-12-24T21:52:00+03:00", "source": "https://halic.edu.tr/wp-content/uploads/duyurular/2026/12/18/2026-2027-guz-donemi-final-sinav-programi-tum-liste.xlsx","exams":[
+{"updated_at": "2026-12-25T17:50:44+03:00", "source": "https://halic.edu.tr/wp-content/uploads/duyurular/2026/12/18/2026-2027-guz-donemi-final-sinav-programi-tum-liste.xlsx","exams":[
 {"id":"CCC0101-2026-12-26-09:00-10:00","code":"CCC0101","name":"Turkısh Language for International Students I","search_code":"ccc0101","date":"2026-12-26","start":"09:00","end":"10:00","rooms":["7614","7616"]},
 {"id":"HLU0001-2026-12-26-09:00-10:00","code":"HLU0001","name":"Creative Writing I","search_code":"hlu0001","date":"2026-12-26","start":"09:00","end":"10:00","rooms":["12525","12524"]},
 {"id":"HLU0551-2026-12-26-09:00-10:00","code":"HLU0551","name":"Italian I","search_code":"hlu0551","date":"2026-12-26","start":"09:00","end":"10:00","rooms":["11530"]},
@@ -7,7 +7,7 @@
 {"id":"OAE231-2026-12-26-10:00-11:00","code":"OAE231","name":"Temel Müzik Eğitimi","search_code":"oae231","date":"2026-12-26","start":"10:00","end":"11:00","rooms":["6244"]},
 {"id":"REK4105-2026-12-26-10:00-11:00","code":"REK4105","name":"Ekorekreasyon (M1)","search_code":"rek4105","date":"2026-12-26","start":"10:00","end":"11:00","rooms":["6123"]},
 {"id":"ANT2171-2026-12-26-11:00-12:00","code":"ANT2171","name":"Tenis Uzmanlık I","search_code":"ant2171","date":"2026-12-26","start":"11:00","end":"12:00","rooms":["6121"]},
-{"id":"CCC0105-2026-12-26-11:00-13:00","code":"CCC0105","name":"Advanced English I","search_code":"ccc0105","date":"2026-12-26","start":"11:00","end":"13:00","rooms":["8519","8526","11525","11530","11519","12227","12522","12527","7614","7616","7423","12221","12222","12226"]},
+{"id":"CCC0105-2026-12-26-11:00-13:00","code":"CCC0105","name":"Advanced English I","search_code":"ccc0105","date":"2026-12-26","start":"11:00","end":"13:00","rooms":["8519","8526","11525","11530","11519","12227","12522","12527","7614","7616","7430","12221","12222","12226"]},
 {"id":"HLU0107-2026-12-26-11:00-13:00","code":"HLU0107","name":"English for Academic Purposes III","search_code":"hlu0107","date":"2026-12-26","start":"11:00","end":"13:00","rooms":["12325","12223"]},
 {"id":"REK1006-2026-12-26-12:00-13:00","code":"REK1006","name":"Terapatik Rekreasyon","search_code":"rek1006","date":"2026-12-26","start":"12:00","end":"13:00","rooms":["6101"]},
 {"id":"HLU0105-2026-12-26-13:00-15:00","code":"HLU0105","name":"English for Academic Purposes I","search_code":"hlu0105","date":"2026-12-26","start":"13:00","end":"15:00","rooms":["12226","7418","7430"]},
@@ -124,7 +124,7 @@
 {"id":"SSF0880-2026-12-28-11:00-12:00","code":"SSF0880","name":"Research Techniques and Statistics in Sports","search_code":"ssf0880","date":"2026-12-28","start":"11:00","end":"12:00","rooms":["6231"]},
 {"id":"TGT2001-2026-12-28-11:00-12:00","code":"TGT2001","name":"Radyolojik Görüntüleme III","search_code":"tgt2001","date":"2026-12-28","start":"11:00","end":"12:00","rooms":["11527"]},
 {"id":"UTE1017-2026-12-28-11:00-13:00","code":"UTE1017","name":"Temel Matematik","search_code":"ute1017","date":"2026-12-28","start":"11:00","end":"13:00","rooms":["10518"]},
-{"id":"İŞL3003-2026-12-28-11:00-13:00","code":"İŞL3003","name":"Maliyet ve Yönetim Muhasebesi","search_code":"isl3003","date":"2026-12-28","start":"11:00","end":"13:00","rooms":["5512","5218"]},
+{"id":"İŞL3003-2026-12-28-11:00-13:00","code":"İŞL3003","name":"Maliyet ve Yönetim Muhasebesi","search_code":"isl3003","date":"2026-12-28","start":"11:00","end":"13:00","rooms":["5415","5417","5314"]},
 {"id":"BGT2110-2026-12-28-12:00-13:00","code":"BGT2110","name":"Bulut Bilişim","search_code":"bgt2110","date":"2026-12-28","start":"12:00","end":"13:00","rooms":["11608"]},
 {"id":"BTP1001-2026-12-28-12:00-13:00","code":"BTP1001","name":"Elektronik","search_code":"btp1001","date":"2026-12-28","start":"12:00","end":"13:00","rooms":["10335"],"section":"4"},
 {"id":"BUS3001-2026-12-28-12:00-13:00","code":"BUS3001","name":"Fundamentals of Finance","search_code":"bus3001","date":"2026-12-28","start":"12:00","end":"13:00","rooms":["5610","5313"],"section":"1; 2"},
@@ -861,7 +861,6 @@
 {"id":"TDE2103-2026-12-31-11:00-13:00","code":"TDE2103","name":"Güzel Konuşma ve Yazma","search_code":"tde2103","date":"2026-12-31","start":"11:00","end":"13:00","rooms":["12601"]},
 {"id":"TDE3009-2026-12-31-11:00-13:00","code":"TDE3009","name":"Âşık Edebiyatı","search_code":"tde3009","date":"2026-12-31","start":"11:00","end":"13:00","rooms":["12517"]},
 {"id":"TMT4003-2026-12-31-11:00-12:00","code":"TMT4003","name":"Klasik Türk Motifleri ve Çağdaş Moda","search_code":"tmt4003","date":"2026-12-31","start":"11:00","end":"12:00","rooms":["ÖDEV / DERSLİK"]},
-{"id":"İŞL4207-2026-12-31-11:00-13:00","code":"İŞL4207","name":"Uluslararası Finansal Raporlama Standartları","search_code":"isl4207","date":"2026-12-31","start":"11:00","end":"13:00","rooms":["5316","5412"]},
 {"id":"ACL403-2026-12-31-12:00-14:00","code":"ACL403","name":"Advanced Translation  I","search_code":"acl403","date":"2026-12-31","start":"12:00","end":"14:00","rooms":["10517"]},
 {"id":"ANT2003-2026-12-31-12:00-13:00","code":"ANT2003","name":"Antrenörlükte İletişim Becerileri","search_code":"ant2003","date":"2026-12-31","start":"12:00","end":"13:00","rooms":["6521"]},
 {"id":"BPP2001-2026-12-31-12:00-13:00","code":"BPP2001","name":"Nesne Yönelimli Programlama","search_code":"bpp2001","date":"2026-12-31","start":"12:00","end":"13:00","rooms":["8620"],"section":"2; 6"},
